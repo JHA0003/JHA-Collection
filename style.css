@@ -1,0 +1,48 @@
+:root{
+    --pink:#ff6fa5;
+    --lightpink:#ffd6e5;
+    --soft:#fff5f8;
+    --white:#ffffff;
+    --dark:#333;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:var(--soft);color:var(--dark)}
+
+.container{max-width:1200px;margin:auto;padding:0 20px}
+
+/* NAVBAR */
+nav{background:white;box-shadow:0 4px 15px rgba(0,0,0,0.08);position:sticky;top:0;z-index:1000}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-weight:700;font-size:22px;color:var(--pink)}
+.menu a{margin-left:22px;text-decoration:none;color:#444;font-weight:500;position:relative}
+.menu a::after{content:"";position:absolute;width:0;height:2px;background:var(--pink);left:0;bottom:-4px;transition:0.3s}
+.menu a:hover::after{width:100%}
+
+/* HERO */
+.hero{padding:70px 0}
+.hero-inner{display:flex;align-items:center;gap:60px}
+.hero-text{flex:1}
+.hero-text h1{font-size:40px;color:var(--pink);margin-bottom:20px;line-height:1.3}
+.hero-text p{margin-bottom:25px;color:#555}
+.hero-image{flex:1;height:350px;background:var(--lightpink);border-radius:18px;display:flex;align-items:center;justify-content:center;color:#999;font-weight:500}
+
+.buy-btn{background:var(--pink);color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:600;transition:0.3s;display:inline-block}
+.buy-btn:hover{background:#e85a90;transform:translateY(-3px)}
+
+/* PRODUCTS */
+.products{padding:60px 0}
+.products h1{color:var(--pink);margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+.card{background:white;padding:20px;border-radius:18px;text-align:center;transition:0.3s;box-shadow:0 8px 20px rgba(0,0,0,0.05)}
+.card:hover{transform:translateY(-8px)}
+.img-box{height:200px;background:var(--lightpink);border-radius:12px;margin-bottom:15px;display:flex;align-items:center;justify-content:center;color:#999}
+.card h3{margin-bottom:10px}
+
+footer{background:white;text-align:center;padding:25px;margin-top:50px;color:#777}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:900px){
+.hero-inner{flex-direction:column;text-align:center}
+.hero-text h1{font-size:30px}
+.menu{display:none}
+}
